@@ -5,8 +5,9 @@ This project recreates the classic Snake gameplay with textured graphics, sound 
 
 ---
 
-## screenshots
+## Gameplay Preview
 
+![Gameplay](preview.gif)
 
 ---
 
